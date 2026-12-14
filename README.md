@@ -1,5 +1,6 @@
 [![Lean 4](https://img.shields.io/github/actions/workflow/status/catskillsresearch/icon2lean/build.yml?label=Lean%204)](https://github.com/catskillsresearch/icon2lean/actions/workflows/build.yml)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.15520-b31b1b.svg)](https://arxiv.org/abs/2606.15520)
+[![HAL.science hal-05770115v1](https://img.shields.io/badge/HAL.science-hal--05770115v1-0f766e.svg)](https://hal.science/hal-05770115)
 
 # icon2lean
 
